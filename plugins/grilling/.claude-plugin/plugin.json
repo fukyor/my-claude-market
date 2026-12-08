@@ -1,0 +1,19 @@
+{
+  "name": "grilling",
+  "version": "1.0.0",
+  "description": "Adds a /grilling me",
+  "author": {
+    "name": "gzy",
+    "url": "https://github.com/fukyor/"
+  },
+  "homepage": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling",
+  "repository": "https://github.com/mattpocock/skills/",
+  "license": "MIT",
+  "keywords": [
+    "grill"
+  ],
+  "skills": [
+    "./skills/"
+  ],
+  "agents": []
+}

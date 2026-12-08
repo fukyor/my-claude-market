@@ -42,6 +42,12 @@
       "source": "./plugins/playwright",
       "description": "Adds a /playwright-cli skill",
       "strict": true
+    },
+    {
+      "name": "grilling",
+      "source": "./plugins/grilling",
+      "description": "Adds a /grilling skill",
+      "strict": true
     }
   ]
 }
