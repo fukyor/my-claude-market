@@ -6,8 +6,8 @@
     "name": "gzy",
     "url": "https://github.com/fukyor/"
   },
-  "homepage": "https://github.com/",
-  "repository": "https://github.com/",
+  "homepage": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+  "repository": "https://github.com/anthropics/skills",
   "license": "MIT",
   "keywords": [
     "xlsx"
